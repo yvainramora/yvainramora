@@ -23,9 +23,9 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=yvainramora&theme=tokyo-night&hide_border=true" height="165">
-  <img src="https://streak-stats.demolab.com?user=0v41n&theme=tokyonight&hide_border=true" height="165">
+  <img src="https://streak-stats.demolab.com?user=yvainramora&theme=tokyonight&hide_border=true" height="165">
 </p>
 
 <p align="center"s>
-  <img src="https://count.getloli.com/@0v41n?theme=capoo-2&padding=4&darkmode=1" alt="Visitor counter" height="80">
+  <img src="https://count.getloli.com/@yvainramora?theme=capoo-2&padding=4&darkmode=1" alt="Visitor counter" height="80">
 </p>
