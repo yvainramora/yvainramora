@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="avatar.png" alt="Yvain's Avatar" width="120">
+  <img src="pfp.png" alt="Yvain's Avatar" width="120">
 </p>
 
 <h3 align="center">Yvain Ramora</h3>
